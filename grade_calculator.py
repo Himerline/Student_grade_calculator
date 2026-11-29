@@ -1,6 +1,6 @@
 
 
-print("Student Grade Calculator")
+print("Advanced Student Grade Calculator")
 
 try:
     grade1 = float(input("Enter first grade: "))
