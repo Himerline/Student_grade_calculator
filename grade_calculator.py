@@ -12,6 +12,19 @@ try:
 
         print(f"Average grade: {average:.2f}%")
 
+        if average >= 90:
+            letter = "A"
+        elif average >= 80:
+            letter = "B"
+        elif average >= 70:
+            letter = "C"
+        elif average >= 64:
+            letter = "D"
+        else:
+            letter = "F"
+
+        print("Letter grade:", letter)
+
         if average >= 64:
             print("Status: Pass")
         else:
@@ -22,3 +35,5 @@ try:
 
 except ValueError:
     print("Invalid input. Please enter numbers only.")
+
+
